@@ -10,6 +10,7 @@
       text-align: center;
       margin-top: 100px;
       color: white;
+      overflow: hidden;
     }
 
     h1 {
@@ -44,14 +45,14 @@
 </head>
 <body>
 
-  <h1>¿Quieres ser mi San Valentín, Dominic? 💕</h1>
+  <h1>¿Quieres ser mi San Valentín, mi niño? 💕</h1>
 
   <button class="yes" onclick="respuestaSi()">Sí 💖</button>
   <button class="no" onmouseover="moverBoton()">No 😢</button>
 
   <script>
     function respuestaSi() {
-      document.body.innerHTML = "<h1>💘 No importa dónde estemos ni qué idioma hablemos, siempre encontraré la forma de decirte: Te amo, Dominic 💖</h1>";
+      document.body.innerHTML = "<h1>💘 No importa dónde estemos ni qué idioma hablemos, siempre encontraré la forma de decirte: Te amo, mi niño 💖</h1>";
     }
 
     function moverBoton() {
